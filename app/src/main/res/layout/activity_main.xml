@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:background="#1E1E2E">
+
+
+    <TextView
+        android:id="@+id/timerText"
+        android:text="Time: 30"
+        android:textSize="24sp"
+        android:textColor="#FFFFFF"
+        android:layout_width="100dp"
+        android:layout_height="60dp"
+        android:layout_marginBottom="20dp" />
+
+
+    <TextView
+        android:id="@+id/scoreText"
+        android:text="Score: 0"
+        android:textSize="26sp"
+        android:layout_width="100dp"
+        android:layout_height="60dp"
+        android:textColor="#FFFFFF"
+        android:layout_marginBottom="30dp" />
+
+
+    <Button
+        android:id="@+id/tapButton"
+        android:text="TAP!"
+        android:textSize="22sp"
+        android:layout_width="200dp"
+        android:layout_height="200dp"
+        android:backgroundTint="#4CAF50" />
+
+    <Button
+        android:id="@+id/restartButton"
+        android:text="RESTART"
+        android:layout_marginTop="20dp"
+        android:visibility="gone"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content" />
+
+
+    <TextView
+        android:id="@+id/highScoreText"
+        android:text="High Score: 0"
+        android:textColor="#FFD700"
+        android:textSize="20sp"
+        android:layout_width="100dp"
+        android:layout_height="60dp"
+        android:layout_marginTop="10dp" />
+</LinearLayout>
